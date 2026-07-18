@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://b2l15lm2w5klv"]
+
+[ext_resource type="Script" uid="uid://c036sdikmupx8" path="res://static_body_2d.gd" id="1_3sx82"]
+
+[sub_resource type="Curve2D" id="Curve2D_8hjg8"]
+bake_interval = 52.58
+_data = {
+"points": PackedVector2Array(-185.7632, -146.25003, 185.7632, 146.25003, 185, 190, -120.07898, 16.421057, 120.07898, -16.421057, 409, 357, 0, 0, 0, 0, 776, 432, 0, 0, 0, 0, 561, 421, 0, 0, 0, 0, 198, 390, 0, 0, 0, 0, 185, 190)
+}
+point_count = 6
+
+[node name="StaticBody2D" type="StaticBody2D"]
+position = Vector2(-1, 0)
+script = ExtResource("1_3sx82")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(4, 0)
+
+[node name="Path2D" type="Path2D" parent="."]
+position = Vector2(2, 0)
+curve = SubResource("Curve2D_8hjg8")
+
+[node name="Line2D" type="Line2D" parent="."]

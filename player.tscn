@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://20vjl7e8a6ys"]
+
+[ext_resource type="Script" uid="uid://csews0mn27o84" path="res://rigid_body_2d.gd" id="1_4flbx"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_sh265"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sh265"]
+radius = 27.166155
+
+[node name="Player" type="Node2D"]
+material = SubResource("CanvasItemMaterial_sh265")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="."]
+script = ExtResource("1_4flbx")
+tilt_sensitivity = 2.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D"]
+shape = SubResource("CircleShape2D_sh265")
